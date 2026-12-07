@@ -420,7 +420,7 @@ window.RAI = {
       title: "Realistic Approaches to Bias Detection and Mitigation in Large Language Models for Humanitarian Application",
       summary: "Practical ways to detect and reduce bias, including disability bias, when LLMs summarise text in humanitarian settings.",
       tags: ["Netherlands Red Cross", "LLMs", "Bias", "Humanitarian"],
-      links: [["Code", "https://github.com/rai-uu/DisBias-Lever2026"]] },
+      links: [["Thesis", "https://studenttheses.uu.nl/handle/20.500.12932/53117"], ["Code", "https://github.com/rai-uu/DisBias-Lever2026"]] },
     { year: 2025, student: "Marijn van Wietmarschen", programme: "MSc thesis", supervisors: "Davide Dell'Anna",
       title: "xSPAM: Introducing and Evaluating Explainability for a Supervised Topic Model",
       summary: "xSPAM, an explainable supervised hierarchical topic model with drift detection, built for Netherlands Red Cross feedback data. A user study found that high-level confidence visualisations were trusted more than word-level attributions.",
