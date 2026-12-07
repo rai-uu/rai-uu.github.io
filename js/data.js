@@ -120,6 +120,10 @@ window.RAI = {
 
   /* ------------------------------------------------------------------ NEWS */
   news: [
+    { date: "2026-11-17", type: "talk", people: ["Chiara Natali"],
+      title: "Chiara Natali presents a review of around 350 Hybrid Intelligence Centre publications at ICAI Exchange 2026 in Utrecht",
+      text: "In the track \"Engineering Hybrid Intelligence Systems\", she used the CARE framework (Collaborativeness, Adaptiveness, Responsibility, Explainability) to show how the centre's founding principles have been put into practice and which building blocks are still missing.",
+      link: "https://www.hybrid-intelligence-centre.nl/news/hybrid-intelligence-centre-brings-human-ai-collaboration-to-icai-exchange-2026/" },
     { date: "2026-09-15", type: "event", people: ["Roos Scheffers", "Floris Bex"],
       title: "Roos Scheffers and Floris Bex co-organise the CERCA 2026 workshop on cognitive and empirical research in computational argumentation, at COMMA 2026 in Barcelona",
       text: "With Srdjan Vesic (CRIL, CNRS). A space for researchers using empirical cognitive methods on argumentation to share materials, present ideas and test studies.",
