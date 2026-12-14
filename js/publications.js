@@ -4,6 +4,50 @@
    Group members are shown in bold automatically (names must match js/data.js). */
 window.RAI_PUBLICATIONS = [
  {
+  "year": 2026,
+  "title": "On relevance and explanations in abstract argumentation frameworks",
+  "authors": [
+   "Giuseppe Pisano",
+   "Henry Prakken",
+   "Giovanni Sartor"
+  ],
+  "venue": "Argument & Computation (online first)",
+  "type": "journal",
+  "link": "https://doi.org/10.1177/19462174261514731"
+ },
+ {
+  "year": 2026,
+  "title": "Legal Reasons for Floating Conclusions",
+  "authors": [
+   "Giuseppe Pisano",
+   "Henry Prakken",
+   "Giovanni Sartor"
+  ],
+  "venue": "Legal Knowledge and Information Systems: JURIX 2026, the 39th Annual Conference, Frontiers in Artificial Intelligence and Applications, vol. 436, pp. 605–615",
+  "type": "conference",
+  "link": "https://doi.org/10.3233/faia261427"
+ },
+ {
+  "year": 2026,
+  "title": "Coherent Factor Hierarchies as Noncontroversial Bipolar Argumentation Frameworks",
+  "authors": [
+   "Henry Prakken"
+  ],
+  "venue": "Legal Knowledge and Information Systems: JURIX 2026, the 39th Annual Conference, Frontiers in Artificial Intelligence and Applications, vol. 436, pp. 616–626",
+  "type": "conference",
+  "link": "https://doi.org/10.3233/faia261428"
+ },
+ {
+  "year": 2026,
+  "title": "Precedential Constraint and Argument Schemes for Legal Case-Based Reasoning",
+  "authors": [
+   "Henry Prakken"
+  ],
+  "venue": "Legal Knowledge and Information Systems: JURIX 2026, the 39th Annual Conference, Frontiers in Artificial Intelligence and Applications, vol. 436, pp. 627–637",
+  "type": "conference",
+  "link": "https://doi.org/10.3233/faia261429"
+ },
+ {
   "year": 2025,
   "title": "Formalizing and evaluating knowledge-based AI tools for intelligence analysis",
   "authors": [

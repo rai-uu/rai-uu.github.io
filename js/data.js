@@ -120,6 +120,14 @@ window.RAI = {
 
   /* ------------------------------------------------------------------ NEWS */
   news: [
+    { date: "2026-12-09", type: "paper", people: ["Henry Prakken"],
+      title: "Three papers by Henry Prakken at JURIX 2026 in Toulouse: on precedential constraint and argument schemes, coherent factor hierarchies, and legal reasons for floating conclusions",
+      text: "[Precedential Constraint and Argument Schemes for Legal Case-Based Reasoning](https://doi.org/10.3233/faia261429) (oral), [Coherent Factor Hierarchies as Noncontroversial Bipolar Argumentation Frameworks](https://doi.org/10.3233/faia261428) and [Legal Reasons for Floating Conclusions](https://doi.org/10.3233/faia261427) (posters). The last one with Giuseppe Pisano and Giovanni Sartor.",
+      link: "https://www.irit.fr/jurix2026/program/" },
+    { date: "2026-12-08", type: "paper", people: ["Henry Prakken"],
+      title: "\"On relevance and explanations in abstract argumentation frameworks\" published in *Argument & Computation*",
+      text: "With Giuseppe Pisano and Giovanni Sartor.",
+      link: "https://doi.org/10.1177/19462174261514731" },
     { date: "2026-11-17", type: "talk", people: ["Chiara Natali"],
       title: "Chiara Natali presents a review of around 350 Hybrid Intelligence Centre publications at ICAI Exchange 2026 in Utrecht",
       text: "In the track \"Engineering Hybrid Intelligence Systems\", she used the CARE framework (Collaborativeness, Adaptiveness, Responsibility, Explainability) to show how the centre's founding principles have been put into practice and which building blocks are still missing.",
